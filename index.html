@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Island Power</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#123;font:14px system-ui,sans-serif;color:#fff;user-select:none;-webkit-user-select:none}
+canvas{display:block;touch-action:none}
+#hud{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:8px;right:8px;background:#0b1e2acc;padding:8px;border-radius:8px;pointer-events:none;white-space:pre-line}
+#btns{position:fixed;right:10px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+button{font:600 16px system-ui,sans-serif;padding:13px 18px;border:0;border-radius:10px;background:#ffd23f;color:#16222a;touch-action:none}
+#menu{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);display:none;grid-template-columns:1fr 1fr;gap:8px;width:min(460px,90vw);background:#0b1e2aee;padding:12px;border-radius:12px}
+</style></head><body>
+<div id="hud"></div>
+<div id="menu"></div>
+<div id="btns"><button id="act" hidden></button><button id="up" hidden></button><button id="build">Build</button></div>
+<script type="module" src="./src/main.js"></script></body></html>

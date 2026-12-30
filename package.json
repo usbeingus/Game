@@ -1,0 +1,8 @@
+{
+  "name": "island-power",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "vite build --base=./" },
+  "dependencies": { "@capacitor/android": "6.1.2", "@capacitor/core": "6.1.2", "three": "0.128.0" },
+  "devDependencies": { "@capacitor/cli": "6.1.2", "vite": "5.4.8" }
+}
